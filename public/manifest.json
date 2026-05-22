@@ -1,0 +1,33 @@
+{
+  "name": "EcoDrop",
+  "short_name": "EcoDrop",
+  "description": "Descarte certo de medicamentos e produtos agrícolas — ganhe pontos e recompensas.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#16A34A",
+  "lang": "pt-BR",
+  "categories": ["lifestyle", "health", "social", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
